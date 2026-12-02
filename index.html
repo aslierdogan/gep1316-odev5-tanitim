@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aslı Erdoğan | Dijital Kartvizit ve Portfolyo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="ust-alan">
+    <div class="kapsayici ust-icerik">
+      <img src="https://placehold.co/140x140/1e3a8a/ffffff?text=AE" alt="Aslı Erdoğan dijital kartvizit profil simgesi" class="profil-gorsel">
+      <div>
+        <h1>Aslı Erdoğan</h1>
+        <p class="alt-baslik">Bahçeşehir Üniversitesi İşletme Lisans Öğrencisi | Veri Analizi &amp; Yazılım Meraklısı</p>
+        <nav aria-label="Sayfa içi gezinme">
+          <ul class="menu">
+            <li><a href="#hakkimda">Hakkımda</a></li>
+            <li><a href="#calismalar">Çalışmalarım</a></li>
+            <li><a href="#iletisim">İletişim</a></li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <main class="kapsayici">
+    <section id="hakkimda" class="bolum">
+      <h2>Hakkımda ve İlgi Alanlarım</h2>
+      <p>
+        İşletme eğitimimi veri okuryazarlığı, temel yazılım geliştirme ve dijital tasarım becerileriyle birleştirerek
+        iş süreçlerinde veriye dayalı karar alma üzerine kendimi geliştiriyorum.
+      </p>
+      <h3>Odaklandığım Alanlar</h3>
+      <ul class="ilgi-listesi">
+        <li>Veri Analizi ve Raporlama (Excel Power Query, Pivot Tablolar ve Görselleştirme)</li>
+        <li>Python Programlama ve İş Süreçleri Otomasyonu (Google Colab &amp; GitHub)</li>
+        <li>Dijital Çizim ve Sunum Tasarımı</li>
+      </ul>
+    </section>
+
+    <section id="calismalar" class="bolum">
+      <h2>Bu Dersteki ve Dönem İçi Çalışmalarım</h2>
+      <div class="kart-izgara">
+        <article class="kart">
+          <h3>Kafe Sipariş Takip Uygulaması</h3>
+          <p>Python sözlük (dictionary) ve liste yapılarını karşılaştırarak geliştirdiğim sipariş kayıt uygulaması.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+        </article>
+
+        <article class="kart">
+          <h3>Kâr Marjı ve KDV Hesaplayıcı</h3>
+          <p>İşletme maliyet ve vergi hesaplamalarını otomatikleştiren, hata ayıklama günlüğüyle belgelenmiş Python betiği.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+        </article>
+
+        <article class="kart">
+          <h3>İBB Raylı Sistemler Veri Analizi</h3>
+          <p>135.783 satırlık istasyon bazlı yolcu veri seti üzerinde veri temizleme, yoğunluk analizi ve görselleştirme.</p>
+          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="iletisim" class="bolum">
+      <h2>İletişim</h2>
+      <form class="iletisim-formu" action="#" method="post">
+        <div class="form-grup">
+          <label for="ad-soyad">Adınız Soyadınız</label>
+          <input type="text" id="ad-soyad" name="ad-soyad" placeholder="Örn: Deniz Yılmaz" required>
+        </div>
+
+        <div class="form-grup">
+          <label for="eposta">E-posta Adresiniz</label>
+          <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+        </div>
+
+        <div class="form-grup">
+          <label for="konu">Mesaj Konusu</label>
+          <input type="text" id="konu" name="konu" placeholder="Proje veya iş birliği konusu" required>
+        </div>
+
+        <button type="submit" class="gonder-btn">Mesaj Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="alt-bilgi">
+    <p>&copy; 2026 Aslı Erdoğan – GEP1316 Kodlama Okuryazarlığı</p>
+  </footer>
+
+</body>
+</html>
