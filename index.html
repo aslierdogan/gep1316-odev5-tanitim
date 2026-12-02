@@ -19,6 +19,7 @@
             <li><a href="#hakkimda">Hakkımda</a></li>
             <li><a href="#calismalar">Çalışmalarım</a></li>
             <li><a href="#iletisim">İletişim</a></li>
+            <li><button type="button" id="tema-btn" class="tema-btn">Karanlık Mod</button></li>
           </ul>
         </nav>
       </div>
@@ -38,6 +39,11 @@
         <li>Python Programlama ve İş Süreçleri Otomasyonu (Google Colab &amp; GitHub)</li>
         <li>Dijital Çizim ve Sunum Tasarımı</li>
       </ul>
+
+      <div class="ipucu-kutusu">
+        <button type="button" id="ipucu-btn" class="gonder-btn">Günün Veri / Kod İpucunu Göster</button>
+        <p id="ipucu-metin" class="ipucu-metin">İpucu görmek için düğmeye tıklayın.</p>
+      </div>
     </section>
 
     <section id="calismalar" class="bolum">
@@ -46,26 +52,26 @@
         <article class="kart">
           <h3>Kafe Sipariş Takip Uygulaması</h3>
           <p>Python sözlük (dictionary) ve liste yapılarını karşılaştırarak geliştirdiğim sipariş kayıt uygulaması.</p>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+          <a href="https://github.com/aslierdogan" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
         </article>
 
         <article class="kart">
           <h3>Kâr Marjı ve KDV Hesaplayıcı</h3>
           <p>İşletme maliyet ve vergi hesaplamalarını otomatikleştiren, hata ayıklama günlüğüyle belgelenmiş Python betiği.</p>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+          <a href="https://github.com/aslierdogan" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
         </article>
 
         <article class="kart">
           <h3>İBB Raylı Sistemler Veri Analizi</h3>
           <p>135.783 satırlık istasyon bazlı yolcu veri seti üzerinde veri temizleme, yoğunluk analizi ve görselleştirme.</p>
-          <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
+          <a href="https://github.com/aslierdogan" target="_blank" rel="noopener noreferrer">GitHub Deposunu İncele</a>
         </article>
       </div>
     </section>
 
     <section id="iletisim" class="bolum">
       <h2>İletişim</h2>
-      <form class="iletisim-formu" action="#" method="post">
+      <form id="iletisim-form" class="iletisim-formu" novalidate>
         <div class="form-grup">
           <label for="ad-soyad">Adınız Soyadınız</label>
           <input type="text" id="ad-soyad" name="ad-soyad" placeholder="Örn: Deniz Yılmaz" required>
@@ -76,12 +82,12 @@
           <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
         </div>
 
-        <div class="form-grup">
-          <label for="konu">Mesaj Konusu</label>
-          <input type="text" id="konu" name="konu" placeholder="Proje veya iş birliği konusu" required>
-        </div>
+        <p class="aydinlatma-notu">
+          Aydınlatma Metni: Yalnızca geri dönüş amacıyla ad-soyad ve e-posta bilgisi istenir; veriler tarayıcıda kalıcı olarak depolanmaz.
+        </p>
 
         <button type="submit" class="gonder-btn">Mesaj Gönder</button>
+        <p id="form-mesaj" role="status" aria-live="polite"></p>
       </form>
     </section>
   </main>
@@ -90,5 +96,6 @@
     <p>&copy; 2026 Aslı Erdoğan – GEP1316 Kodlama Okuryazarlığı</p>
   </footer>
 
+  <script src="script.js"></script>
 </body>
 </html>

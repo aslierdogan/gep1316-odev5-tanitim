@@ -1,4 +1,3 @@
-/* Temel Sıfırlama ve Kutu Modeli */
 * {
   box-sizing: border-box;
   margin: 0;
@@ -18,7 +17,6 @@ body {
   padding: 0 20px;
 }
 
-/* Üst Alan (Header) */
 .ust-alan {
   background-color: #0f172a;
   color: #ffffff;
@@ -53,25 +51,34 @@ h1 {
 .menu {
   list-style: none;
   display: flex;
-  gap: 16px;
+  align-items: center;
+  gap: 14px;
 }
 
-.menu a {
+.menu a,
+.tema-btn {
   color: #ffffff;
   text-decoration: none;
   background-color: #1d4ed8;
   padding: 6px 14px;
   border-radius: 6px;
   font-weight: 600;
+  border: none;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.tema-btn {
+  background-color: #0f766e;
 }
 
 .menu a:hover,
-.menu a:focus {
-  background-color: #3b82f6;
+.menu a:focus,
+.tema-btn:hover,
+.tema-btn:focus {
   outline: 3px solid #fde047;
 }
 
-/* Ana Bölümler */
 .bolum {
   background-color: #ffffff;
   margin-top: 24px;
@@ -104,7 +111,19 @@ h3 {
   margin-bottom: 6px;
 }
 
-/* Kart Bölümü (Flexbox) */
+.ipucu-kutusu {
+  margin-top: 16px;
+  padding: 14px;
+  background-color: #eff6ff;
+  border-left: 4px solid #1d4ed8;
+  border-radius: 6px;
+}
+
+.ipucu-metin {
+  margin-top: 10px;
+  font-weight: 600;
+}
+
 .kart-izgara {
   display: flex;
   gap: 16px;
@@ -133,11 +152,6 @@ h3 {
   text-decoration: underline;
 }
 
-.kart a:focus {
-  outline: 3px solid #1d4ed8;
-}
-
-/* İletişim Formu */
 .iletisim-formu {
   display: flex;
   flex-direction: column;
@@ -153,7 +167,6 @@ h3 {
 
 label {
   font-weight: 600;
-  color: #0f172a;
 }
 
 input {
@@ -165,7 +178,11 @@ input {
 
 input:focus {
   outline: 3px solid #2563eb;
-  border-color: #2563eb;
+}
+
+.aydinlatma-notu {
+  font-size: 0.85rem;
+  color: #475569;
 }
 
 .gonder-btn {
@@ -186,7 +203,6 @@ input:focus {
   outline: 3px solid #fde047;
 }
 
-/* Alt Bilgi */
 .alt-bilgi {
   text-align: center;
   padding: 20px;
@@ -195,7 +211,44 @@ input:focus {
   font-size: 0.9rem;
 }
 
-/* Mobil Uyum (@media kuralı) */
+/* Karanlık Tema Kuralları */
+body.karanlik-tema {
+  background-color: #020617;
+  color: #f8fafc;
+}
+
+body.karanlik-tema .bolum {
+  background-color: #0f172a;
+  border-color: #334155;
+}
+
+body.karanlik-tema h2 {
+  color: #93c5fd;
+  border-bottom-color: #334155;
+}
+
+body.karanlik-tema h3,
+body.karanlik-tema .aydinlatma-notu,
+body.karanlik-tema .alt-bilgi {
+  color: #e2e8f0;
+}
+
+body.karanlik-tema .kart,
+body.karanlik-tema .ipucu-kutusu {
+  background-color: #1e293b;
+  border-color: #475569;
+}
+
+body.karanlik-tema .kart a {
+  color: #93c5fd;
+}
+
+body.karanlik-tema input {
+  background-color: #1e293b;
+  color: #ffffff;
+  border-color: #64748b;
+}
+
 @media (max-width: 768px) {
   .ust-icerik {
     flex-direction: column;
